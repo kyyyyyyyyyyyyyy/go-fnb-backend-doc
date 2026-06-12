@@ -1,0 +1,31 @@
+info:
+  name: create product
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8081/api/products
+  body:
+    type: json
+    data: |-
+      {
+        "name": "infuse water",
+        "capital_price": 15000,
+        "tax": 1500,
+        "profit": 3000,
+        "outlet_id": "2eff40b1-5971-4ad3-8e36-8f485c0403a1",
+        "category_ids": [
+          "76eddabd-caed-474b-ac23-6a47f9885ac9",
+          "3e0e03b4-149b-4785-8a26-ee8676d9a850"
+        ]
+      }
+  auth:
+    type: bearer
+    token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1NmFkOGI1ZC0zZmRlLTRjNDItODViYy1hMGM0MmMxMzg5OGYiLCJleHAiOjE3ODEyNzE5MzZ9.SF92xfLOnRaq3szI4FwDkzFD2G0B3VFW6QiQfzBl7pE
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

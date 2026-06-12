@@ -1,0 +1,15 @@
+info:
+  name: delete product
+  type: http
+  seq: 5
+
+http:
+  method: DELETE
+  url: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1NmFkOGI1ZC0zZmRlLTRjNDItODViYy1hMGM0MmMxMzg5OGYiLCJleHAiOjE3ODEzNjcxNTJ9.y4ast064p0rdFJ-YoVZUDsgzrfJKqPu7bAgAFVdkJvE
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

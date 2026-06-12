@@ -1,0 +1,23 @@
+info:
+  name: update product
+  type: http
+  seq: 4
+
+http:
+  method: PATCH
+  url: http://localhost:8081/api/products/2eff40b1-5971-4ad3-8e36-8f485c0403a1/8144405e-5fc1-4fb0-8f4b-d1afa0b382a9
+  body:
+    type: json
+    data: |-
+      {
+        "profit": 10000
+      }
+  auth:
+    type: bearer
+    token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1NmFkOGI1ZC0zZmRlLTRjNDItODViYy1hMGM0MmMxMzg5OGYiLCJleHAiOjE3ODEyNzE5MzZ9.SF92xfLOnRaq3szI4FwDkzFD2G0B3VFW6QiQfzBl7pE
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
