@@ -1,0 +1,23 @@
+info:
+  name: update
+  type: http
+  seq: 4
+
+http:
+  method: PATCH
+  url: http://localhost:8081/api/orders/2eff40b1-5971-4ad3-8e36-8f485c0403a1/0711bb36-8443-420c-a9bd-4f3eb67b73c6/status
+  body:
+    type: json
+    data: |-
+      {
+        "status": "done"
+      }
+  auth:
+    type: bearer
+    token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxNTFlZDFmMy1mNDMzLTQ3MzEtYWFiOS0yNDJiNjEyYjcxNzkiLCJleHAiOjE3ODI0MDQwNTV9.e3wraYuZJQdDFneEX93jnWCpO5M_slqer0DrVBwJ-a0
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

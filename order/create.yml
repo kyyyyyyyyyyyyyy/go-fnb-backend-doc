@@ -1,0 +1,32 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8081/api/orders/consume
+  body:
+    type: json
+    data: |-
+      {
+        "order_name": "atas bawah",
+        "order_type": "dine in",
+        "table_id": "9d4e7ac3-9b39-4162-a4db-cdfdbf448d45",
+        "outlet_id": "2eff40b1-5971-4ad3-8e36-8f485c0403a1",
+        "notes": "pesanan meja dekat jendela",
+
+        "order_items": [
+          {
+            "product_id": "f313e883-2de2-462b-8c63-c0e424ba6a82",
+            "qty": 2,
+            "notes": "tanpa es"
+          }
+        ]
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

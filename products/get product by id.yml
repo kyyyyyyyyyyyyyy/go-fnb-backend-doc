@@ -8,7 +8,7 @@ http:
   url: http://localhost:8081/api/products/2eff40b1-5971-4ad3-8e36-8f485c0403a1/8144405e-5fc1-4fb0-8f4b-d1afa0b382a9
   auth:
     type: bearer
-    token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1NmFkOGI1ZC0zZmRlLTRjNDItODViYy1hMGM0MmMxMzg5OGYiLCJleHAiOjE3ODEyNzE5MzZ9.SF92xfLOnRaq3szI4FwDkzFD2G0B3VFW6QiQfzBl7pE
+    token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1NmFkOGI1ZC0zZmRlLTRjNDItODViYy1hMGM0MmMxMzg5OGYiLCJleHAiOjE3ODEzNjcxNTJ9.y4ast064p0rdFJ-YoVZUDsgzrfJKqPu7bAgAFVdkJvE
 
 settings:
   encodeUrl: true

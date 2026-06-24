@@ -10,11 +10,16 @@ http:
     type: json
     data: |-
       {
-        "profit": 10000
+        "remove_category_ids": [
+          "3e0e03b4-149b-4785-8a26-ee8676d9a850"
+        ],
+        "add_category_ids": [
+          "76eddabd-caed-474b-ac23-6a47f9885ac9"
+        ]
       }
   auth:
     type: bearer
-    token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1NmFkOGI1ZC0zZmRlLTRjNDItODViYy1hMGM0MmMxMzg5OGYiLCJleHAiOjE3ODEyNzE5MzZ9.SF92xfLOnRaq3szI4FwDkzFD2G0B3VFW6QiQfzBl7pE
+    token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1NmFkOGI1ZC0zZmRlLTRjNDItODViYy1hMGM0MmMxMzg5OGYiLCJleHAiOjE3ODEzNjcxNTJ9.y4ast064p0rdFJ-YoVZUDsgzrfJKqPu7bAgAFVdkJvE
 
 settings:
   encodeUrl: true

@@ -10,7 +10,7 @@ http:
     type: json
     data: |-
       {
-        "name": "infuse water",
+        "name": "original coffe",
         "capital_price": 15000,
         "tax": 1500,
         "profit": 3000,
@@ -22,7 +22,7 @@ http:
       }
   auth:
     type: bearer
-    token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1NmFkOGI1ZC0zZmRlLTRjNDItODViYy1hMGM0MmMxMzg5OGYiLCJleHAiOjE3ODEyNzE5MzZ9.SF92xfLOnRaq3szI4FwDkzFD2G0B3VFW6QiQfzBl7pE
+    token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1NmFkOGI1ZC0zZmRlLTRjNDItODViYy1hMGM0MmMxMzg5OGYiLCJleHAiOjE3ODE4NDQxNTB9.uGH2rz8pM7XlMHJtzR7E77PHWvf9HKhC1um43sP-jrA
 
 settings:
   encodeUrl: true

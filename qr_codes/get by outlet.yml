@@ -8,7 +8,7 @@ http:
   url: http://localhost:8081/api/qrcodes/outlet/15c4bdc8-984d-4b8f-85bc-8dada8265586
   auth:
     type: bearer
-    token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI3NWEwMzhlMi1hMTg4LTRkNTUtOGI2NS0xNDk3NDJkYWJmMWMiLCJleHAiOjE3ODAwNjk5MTN9.V0yD0igy-xDAMnHFK-clg87kQNv1VKFcwyuMaCkDmrk
+    token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiI1NmFkOGI1ZC0zZmRlLTRjNDItODViYy1hMGM0MmMxMzg5OGYiLCJleHAiOjE3ODE4NDQxNTB9.uGH2rz8pM7XlMHJtzR7E77PHWvf9HKhC1um43sP-jrA
 
 settings:
   encodeUrl: true

@@ -8,7 +8,7 @@ http:
   url: http://localhost:8081/api/outlets/me
   auth:
     type: bearer
-    token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxNTFlZDFmMy1mNDMzLTQ3MzEtYWFiOS0yNDJiNjEyYjcxNzkiLCJleHAiOjE3ODA3MTQzODl9.qIQBfVPjMbCqetp9-nXR_4Py2Seuv51hM4ZSnw8jqbk
+    token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxNTFlZDFmMy1mNDMzLTQ3MzEtYWFiOS0yNDJiNjEyYjcxNzkiLCJleHAiOjE3ODI0MDQwNTV9.e3wraYuZJQdDFneEX93jnWCpO5M_slqer0DrVBwJ-a0
 
 settings:
   encodeUrl: true
